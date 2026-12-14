@@ -40,19 +40,19 @@ Open [notebooks/whisper_lora_pipeline.ipynb](notebooks/whisper_lora_pipeline.ipy
 pip install -r requirements.txt
 
 # 1) Zero-shot baseline
-python -m src.evaluate --lang en_in --split test --out_json outputs/eval_zeroshot.json
+python -m src.evaluate --lang hi_in --split test --out_json outputs/eval_zeroshot.json
 
 # 2) LoRA (no SpecAugment)
-python -m src.train --lang en_in --output_dir outputs/lora-no-specaug --epochs 3 --batch_size 8
-python -m src.evaluate --lang en_in --adapter_dir outputs/lora-no-specaug --split test --out_json outputs/eval_lora.json
+python -m src.train --lang hi_in --output_dir outputs/lora-no-specaug --epochs 3 --batch_size 8
+python -m src.evaluate --lang hi_in --adapter_dir outputs/lora-no-specaug --split test --out_json outputs/eval_lora.json
 
 # 3) LoRA + SpecAugment
-python -m src.train --lang en_in --output_dir outputs/lora-specaug --epochs 3 --batch_size 8 --use_spec_augment
-python -m src.evaluate --lang en_in --adapter_dir outputs/lora-specaug --split test --out_json outputs/eval_specaug.json
+python -m src.train --lang hi_in --output_dir outputs/lora-specaug --epochs 3 --batch_size 8 --use_spec_augment
+python -m src.evaluate --lang hi_in --adapter_dir outputs/lora-specaug --split test --out_json outputs/eval_specaug.json
 
 # 4) SNR stress test + Quantization benchmark + Report
-python -m src.noise_eval --lang en_in --lora_dir outputs/lora-no-specaug --specaug_dir outputs/lora-specaug
-python -m src.quantize_bench --lang en_in --adapter_dir outputs/lora-specaug
+python -m src.noise_eval --lang hi_in --lora_dir outputs/lora-no-specaug --specaug_dir outputs/lora-specaug
+python -m src.quantize_bench --lang hi_in --adapter_dir outputs/lora-specaug
 python -m src.report_gen --outputs_dir outputs --report_path reports/ablation.md
 ```
 

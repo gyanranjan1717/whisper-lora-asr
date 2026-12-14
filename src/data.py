@@ -12,14 +12,16 @@ import numpy as np
 
 TARGET_SAMPLE_RATE = 16000
 DEFAULT_MODEL_NAME = "openai/whisper-small"
-DEFAULT_LANG = "en_in"
+DEFAULT_LANG = "hi_in"
 SEED = 42
 
 FLEURS_LANG_TO_WHISPER = {
-    "en_in": "english",
-    "en_us": "english",
-    "en_gb": "english",
     "hi_in": "hindi",
+    "en_us": "english",
+    "bn_in": "bengali",
+    "ta_in": "tamil",
+    "te_in": "telugu",
+    "mr_in": "marathi",
     "es_419": "spanish",
     "fr_fr": "french",
     "de_de": "german",
@@ -105,7 +107,7 @@ def load_fleurs_splits(
     """Load google/fleurs with strict train / validation / test isolation."""
     from datasets import Audio, load_dataset
 
-    dataset = load_dataset("google/fleurs", lang, trust_remote_code=True)
+    dataset = load_dataset("google/fleurs", lang)
     for split_name in ("train", "validation", "test"):
         dataset[split_name] = dataset[split_name].cast_column(
             "audio", Audio(sampling_rate=TARGET_SAMPLE_RATE)

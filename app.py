@@ -58,7 +58,7 @@ def build_demo():
         gr.Markdown("# Whisper-small LoRA ASR Demo\nUpload a WAV file or record from your microphone.")
         with gr.Row():
             audio_in = gr.Audio(sources=["microphone", "upload"], type="numpy", label="Input Audio")
-            lang_in = gr.Dropdown(choices=["en_in", "hi_in", "en_us"], value=DEFAULT_LANG, label="Language")
+            lang_in = gr.Dropdown(choices=["hi_in", "en_us", "bn_in", "ta_in", "te_in", "mr_in"], value=DEFAULT_LANG, label="Language")
         btn = gr.Button("Transcribe", variant="primary")
         text_out = gr.Textbox(label="Transcription", lines=3)
         with gr.Row():
