@@ -20,7 +20,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install pytest numpy scipy jiwer matplotlib
       - name: Run offline pytest suite
-        run: pytest -v tests/
+        run: python -m pytest -v tests/
       - name: Verify CLI module entrypoints
         run: |
           python -m src.train --help
