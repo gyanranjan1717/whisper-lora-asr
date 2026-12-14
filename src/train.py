@@ -111,7 +111,7 @@ def train(args: argparse.Namespace) -> Path:
         per_device_eval_batch_size=args.batch_size,
         gradient_accumulation_steps=args.gradient_accumulation_steps,
         learning_rate=args.lr,
-        warmup_ratio=0.1,
+        warmup_steps=50,
         num_train_epochs=args.epochs,
         fp16=use_fp16,
         eval_strategy="epoch",
