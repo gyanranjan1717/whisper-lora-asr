@@ -6,17 +6,17 @@
 
 | Model | WER | CER | Substitutions (S) | Deletions (D) | Insertions (I) | Hallucinations Filtered |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Zero-shot `openai/whisper-small` | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
-| LoRA (no SpecAugment) | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
-| LoRA + SpecAugment | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
+| Zero-shot `openai/whisper-small` | 50.39% | 30.13% | 4692 | 1373 | 1447 | 0 (0.00%) |
+| LoRA (no SpecAugment) | 43.25% | 18.74% | 4492 | 854 | 1101 | 0 (0.00%) |
+| LoRA + SpecAugment | 45.02% | 19.55% | 4598 | 894 | 1220 | 0 (0.00%) |
 
 ## 2. Calibrated SNR Stress Test (Clean vs. 20 dB / 10 dB / 5 dB)
 
 | Model | Clean WER | 20 dB SNR WER | 10 dB SNR WER | 5 dB SNR WER |
 | --- | ---: | ---: | ---: | ---: |
-| Zero-Shot | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
-| LoRA | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
-| LoRA + SpecAugment | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] | [PENDING_KAGGLE_RUN] |
+| Zero-Shot | 50.39% | 56.94% | 73.23% | 85.71% |
+| LoRA | 43.25% | 47.32% | 58.38% | 69.97% |
+| LoRA + SpecAugment | 45.02% | 47.91% | 57.38% | 67.94% |
 
 ![SNR Robustness Curve](snr_curve.png)
 
