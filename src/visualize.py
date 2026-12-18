@@ -131,7 +131,7 @@ def plot_snr_crossover(out_dir: Path) -> Path:
     plt.title("Calibrated SNR Stress Test: SpecAugment Crossover Under Heavy Noise")
     plt.legend(loc="upper left")
     plt.tight_layout()
-    out_path = out_dir / "snr_curve.png"
+    out_path = out_dir / "snr_crossover.png"
     plt.savefig(out_path, dpi=160)
     plt.close()
     return out_path

@@ -61,4 +61,4 @@ $$\text{SNR}_{\text{dB}} = 10 \log_{10}\left(\frac{P_{\text{signal}}}{P_{\text{n
 | LoRA (no SpecAugment) | **43.32%** | **47.65%** | 58.84% | 69.13% | +25.81 pp |
 | **LoRA + SpecAugment** | 44.56% | 47.93% | **57.14%** | **68.84%** | **+24.28 pp** |
 
-![SNR Robustness Curve](snr_curve.png)
+![SNR Robustness Curve](snr_crossover.png)
