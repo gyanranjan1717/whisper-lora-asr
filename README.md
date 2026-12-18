@@ -2,7 +2,7 @@
 
 Reproducible PyTorch + PEFT LoRA fine-tuning, SpecAugment ablation, calibrated SNR stress testing, and FP16 vs. INT8 quantization benchmarking for `openai/whisper-small` on a single **Kaggle T4 GPU (16 GB VRAM)**.
 
-- **Kaggle Notebook:** [gyanvats/whisper-lora-asr](https://www.kaggle.com/code/gyanvats/whisper-lora-asr)
+- **Kaggle Notebook:** [gyanvats/whisper-lora](https://www.kaggle.com/code/gyanvats/whisper-lora)
 
 ## Repository Layout
 

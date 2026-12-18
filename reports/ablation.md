@@ -7,16 +7,16 @@
 | Model | WER | CER | Substitutions (S) | Deletions (D) | Insertions (I) | Hallucinations Filtered |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Zero-shot `openai/whisper-small` | 50.39% | 30.13% | 4692 | 1373 | 1447 | 0 (0.00%) |
-| LoRA (no SpecAugment) | 43.25% | 18.74% | 4492 | 854 | 1101 | 0 (0.00%) |
-| LoRA + SpecAugment | 45.02% | 19.55% | 4598 | 894 | 1220 | 0 (0.00%) |
+| LoRA (no SpecAugment) | 43.32% | 18.79% | 4504 | 854 | 1100 | 0 (0.00%) |
+| LoRA + SpecAugment | 44.56% | 19.15% | 4576 | 891 | 1176 | 0 (0.00%) |
 
 ## 2. Calibrated SNR Stress Test (Clean vs. 20 dB / 10 dB / 5 dB)
 
 | Model | Clean WER | 20 dB SNR WER | 10 dB SNR WER | 5 dB SNR WER |
 | --- | ---: | ---: | ---: | ---: |
 | Zero-Shot | 50.39% | 56.94% | 73.23% | 85.71% |
-| LoRA | 43.25% | 47.32% | 58.38% | 69.97% |
-| LoRA + SpecAugment | 45.02% | 47.91% | 57.38% | 67.94% |
+| LoRA | 43.32% | 47.65% | 58.84% | 69.13% |
+| LoRA + SpecAugment | 44.56% | 47.93% | 57.14% | 68.84% |
 
 ![SNR Robustness Curve](snr_curve.png)
 
